@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rambak Kulit Sapi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>Rambak Kulit Sapi</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Beranda</a></li>
+                <li><a href="products.html">Produk</a></li>
+                <li><a href="about.html">Tentang Kami</a></li>
+                <li><a href="contact.html">Kontak</a></li>
+                <li><a href="cart.html" class="cart-link">🛒 Keranjang (<span id="cart-count">0</span>)</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <!-- Decorative circles -->
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+        <div class="circle circle-3"></div>
+        <div class="circle circle-4"></div>
+
+        <div class="hero-content">
+            <div class="badge">RAMBAK KULIT SAPI PREMIUM</div>
+            <h1 class="hero-title-1">Nikmati Setiap</h1>
+            <h2 class="hero-title-2">Gigitan Rambak</h2>
+            <p class="hero-description">Kami menyajikan rambak terbaik dari perkebunan pilihan di seluruh Nusantara. Setiap cangkir adalah cerita tentang cinta, tradisi, dan kualitas tanpa kompromi.</p>
+            
+            <div class="hero-buttons">
+                <a href="products.html" class="btn btn-primary">Jelajahi Menu</a>
+                <a href="about.html" class="btn btn-secondary">Tentang Kami</a>
+            </div>
+        </div>
+
+        <!-- Statistics -->
+        <div class="hero-stats">
+            <div class="stat-item">
+                <div class="stat-number">500+</div>
+                <div class="stat-label">Pelanggan Setia</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">6+</div>
+                <div class="stat-label">Varian Rambak</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">5★</div>
+                <div class="stat-label">Rating Ulasan</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Featured Products -->
+    <section class="featured">
+        <div class="container">
+            <h2>Produk Unggulan</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image"></div>
+                    <h3>Rambak Pedas</h3>
+                    <p>Rambak dengan rasa pedas yang menggigit</p>
+                    <p class="price">Rp 45.000</p>
+                    <button class="btn btn-small" onclick="addToCart('Rambak Pedas', 45000)">Tambah ke Keranjang</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image"></div>
+                    <h3>Rambak Asin</h3>
+                    <p>Rambak original dengan rasa asin gurih</p>
+                    <p class="price">Rp 40.000</p>
+                    <button class="btn btn-small" onclick="addToCart('Rambak Asin', 40000)">Tambah ke Keranjang</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image"></div>
+                    <h3>Rambak Madu</h3>
+                    <p>Rambak dengan sentuhan manis madu</p>
+                    <p class="price">Rp 50.000</p>
+                    <button class="btn btn-small" onclick="addToCart('Rambak Madu', 50000)">Tambah ke Keranjang</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Rambak Kulit Sapi. Semua hak dilindungi.</p>
+            <p>Hubungi kami: +62 895 6110 29000 | Email: info@rambakkulitsapi.com</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

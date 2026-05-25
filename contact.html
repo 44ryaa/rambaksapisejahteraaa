@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - Rambak Kulit Sapi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>🍖 Rambak Kulit Sapi</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="products.html">Produk</a></li>
+                <li><a href="about.html">Tentang Kami</a></li>
+                <li><a href="contact.html" class="active">Kontak</a></li>
+                <li><a href="cart.html" class="cart-link">🛒 Keranjang (<span id="cart-count">0</span>)</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <h1>Hubungi Kami</h1>
+
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h2>Informasi Kontak</h2>
+                    <div class="info-item">
+                        <h3>📍 Alamat</h3>
+                        <p>Jl. Imogiri Timur KM 12<br>Bantul 55781, Yogyakarta, Indonesia</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>📞 Telepon</h3>
+                        <p>+62 895 6110 29000<br>+62 851 2387 3677</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>✉️ Email</h3>
+                        <p>info@rambakkulitsapi.com<br>order@rambakkulitsapi.com</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>🕐 Jam Operasional</h3>
+                        <p>Senin - Minggu<br>08:00 - 20:00 WIB</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>📱 Media Sosial</h3>
+                        <p>
+                            <a href="#" target="_blank">Facebook</a> | 
+                            <a href="#" target="_blank">Instagram</a> | 
+                            <a href="#" target="_blank">WhatsApp</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h2>Kirim Pesan</h2>
+                    <form id="contactForm" onsubmit="submitContact(event)">
+                        <div class="form-group">
+                            <label for="name">Nama *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Nomor Telepon *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subjek *</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Pesan *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+                    </form>
+                    <div id="formMessage" style="margin-top: 15px; display: none;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Rambak Kulit Sapi. Semua hak dilindungi.</p>
+            <p>Hubungi kami: +62 895 6110 29000 | Email: info@rambakkulitsapi.com</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

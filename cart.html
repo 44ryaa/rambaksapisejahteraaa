@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keranjang Belanja - Rambak Kulit Sapi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>Rambak Kulit Sapi</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="products.html">Produk</a></li>
+                <li><a href="about.html">Tentang Kami</a></li>
+                <li><a href="contact.html">Kontak</a></li>
+                <li><a href="cart.html" class="active cart-link">🛒 Keranjang (<span id="cart-count">0</span>)</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Cart Section -->
+    <section class="cart-section">
+        <div class="container">
+            <h1>Keranjang Belanja Anda</h1>
+
+            <div id="cart-empty" class="cart-empty">
+                <p>Keranjang Anda masih kosong</p>
+                <a href="products.html" class="btn btn-primary">Lanjut Belanja</a>
+            </div>
+
+            <div id="cart-content" class="cart-content" style="display: none;">
+                <table class="cart-table">
+                    <thead>
+                        <tr>
+                            <th>Produk</th>
+                            <th>Harga</th>
+                            <th>Jumlah</th>
+                            <th>Total</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cart-items">
+                    </tbody>
+                </table>
+
+                <div class="cart-summary">
+                    <div class="summary-item">
+                        <span>Subtotal:</span>
+                        <span id="subtotal">Rp 0</span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Ongkir:</span>
+                        <span id="shipping">Rp 25.000</span>
+                    </div>
+                    <div class="summary-item total">
+                        <span>Total:</span>
+                        <span id="total">Rp 0</span>
+                    </div>
+                </div>
+
+                <div class="cart-actions">
+                    <a href="products.html" class="btn btn-secondary">Lanjut Belanja</a>
+                    <button onclick="checkout()" class="btn btn-primary">Checkout</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Rambak Kulit Sapi. Semua hak dilindungi.</p>
+            <p>Hubungi kami: +62 895 6110 29000 | Email: info@rambakkulitsapi.com</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        updateCartDisplay();
+    </script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produk - Rambak Kulit Sapi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>Rambak Kulit Sapi</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="products.html" class="active">Produk</a></li>
+                <li><a href="about.html">Tentang Kami</a></li>
+                <li><a href="contact.html">Kontak</a></li>
+                <li><a href="cart.html" class="cart-link">🛒 Keranjang (<span id="cart-count">0</span>)</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Products Section -->
+    <section class="products-section">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+        <div class="container" style="position: relative; z-index: 2;">
+            <h1>Semua Produk Kami</h1>
+
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image"></div>
+                    <h3>Rambak Pedas</h3>
+                    <p>Rambak kulit sapi dengan rasa pedas yang menggigit</p>
+                    <p class="description">Isi: 200g | Kemasan: Plastik vakum</p>
+                    <p class="price">Rp 45.000</p>
+                    <button class="btn btn-small" onclick="addToCart('Rambak Pedas', 45000)">Tambah ke Keranjang</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image"></div>
+                    <h3>Rambak Asin</h3>
+                    <p>Rambak kulit sapi original dengan rasa asin gurih</p>
+                    <p class="description">Isi: 200g | Kemasan: Plastik vakum</p>
+                    <p class="price">Rp 40.000</p>
+                    <button class="btn btn-small" onclick="addToCart('Rambak Asin', 40000)">Tambah ke Keranjang</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image"></div>
+                    <h3>Rambak Madu</h3>
+                    <p>Rambak dengan sentuhan manis madu yang lezat</p>
+                    <p class="description">Isi: 200g | Kemasan: Plastik vakum</p>
+                    <p class="price">Rp 50.000</p>
+                    <button class="btn btn-small" onclick="addToCart('Rambak Madu', 50000)">Tambah ke Keranjang</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image"></div>
+                    <h3>Rambak Bawang</h3>
+                    <p>Rambak dengan aroma bawang yang khas</p>
+                    <p class="description">Isi: 200g | Kemasan: Plastik vakum</p>
+                    <p class="price">Rp 42.000</p>
+                    <button class="btn btn-small" onclick="addToCart('Rambak Bawang', 42000)">Tambah ke Keranjang</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image"></div>
+                    <h3>Rambak Mix Spice</h3>
+                    <p>Rambak dengan berbagai rempah-rempah pilihan</p>
+                    <p class="description">Isi: 250g | Kemasan: Plastik vakum</p>
+                    <p class="price">Rp 55.000</p>
+                    <button class="btn btn-small" onclick="addToCart('Rambak Mix Spice', 55000)">Tambah ke Keranjang</button>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image"></div>
+                    <h3>Paket Bundle (3pcs)</h3>
+                    <p>Bundle hemat 3 pilihan rambak favorit</p>
+                    <p class="description">Isi: 3x200g | Kemasan: Box premium</p>
+                    <p class="price">Rp 120.000</p>
+                    <button class="btn btn-small" onclick="addToCart('Paket Bundle (3pcs)', 120000)">Tambah ke Keranjang</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Rambak Kulit Sapi. Semua hak dilindungi.</p>
+            <p>Hubungi kami: +62 895 6110 29000 | Email: info@rambakkulitsapi.com</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
